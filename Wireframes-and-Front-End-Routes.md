@@ -1,10 +1,10 @@
 # Wireframes
 
 ## Splash/Discover Page:
-![image](https://user-images.githubusercontent.com/46208016/182426637-3b84d917-b3a3-45ff-a5af-05e4d1f30938.png)
+![image](https://user-images.githubusercontent.com/46208016/182428442-aada95c1-7bf9-4713-80e1-ce48c315c8ac.png)
 
 ## Brand Detail Page:
-![image](https://user-images.githubusercontent.com/46208016/182427803-28dfa8b4-528e-4dbf-b4b9-e49455e4a930.png)
+![image](https://user-images.githubusercontent.com/46208016/182428526-0724bf94-d8f1-41ba-ab0c-90455da8f791.png)
 
 # Front End Routes
 Splash/Discover Page
