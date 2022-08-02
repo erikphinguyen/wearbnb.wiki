@@ -7,14 +7,14 @@
 ![image](https://user-images.githubusercontent.com/46208016/182428526-0724bf94-d8f1-41ba-ab0c-90455da8f791.png)
 
 # Front End Routes
-Splash/Discover Page
+## Splash/Discover Page
 GET /
 
-Profile/User Page
+## Profile/User Page
 GET /users/:userId
 
-Individual Brand Page
+## Individual Brand Page
 GET /brands/:brandId
 
-Reviews
+## Reviews
 GET /brands/:brandId/reviews
