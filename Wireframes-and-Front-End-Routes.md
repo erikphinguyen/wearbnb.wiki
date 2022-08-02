@@ -6,12 +6,13 @@
 ## Brand Detail Page:
 ![image](https://user-images.githubusercontent.com/46208016/182428526-0724bf94-d8f1-41ba-ab0c-90455da8f791.png)
 
+## Reviews
+![image](https://user-images.githubusercontent.com/46208016/182429805-c0f237c4-82cd-4109-8bd2-e83a6c53dd59.png)
+
+
 # Front End Routes
 ## Splash/Discover Page
 GET /
-
-## Profile/User Page
-GET /users/:userId
 
 ## Individual Brand Page
 GET /brands/:brandId
